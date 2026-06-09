@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/vladik/Desktop/lab5/ExceptionStack/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/ExceptionStack/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/ExceptionStack.dir/src/stack_exceptions.cpp.o -c /Users/vladik/Desktop/lab5/ExceptionStack/src/stack_exceptions.cpp",
+  "file": "/Users/vladik/Desktop/lab5/ExceptionStack/src/stack_exceptions.cpp",
+  "output": "CMakeFiles/ExceptionStack.dir/src/stack_exceptions.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/ExceptionStack/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/ExceptionStack/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/ExceptionStack.dir/main.cpp.o -c /Users/vladik/Desktop/lab5/ExceptionStack/main.cpp",
+  "file": "/Users/vladik/Desktop/lab5/ExceptionStack/main.cpp",
+  "output": "CMakeFiles/ExceptionStack.dir/main.cpp.o"
+}
+]

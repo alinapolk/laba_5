@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/main.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/main.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/main.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/utils.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/utils.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/utils.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/utils.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/factorial.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/factorial.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/factorial.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/factorial.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/power.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/power.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/power.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/power.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/addition.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/addition.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/addition.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/addition.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/subtraction.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/subtraction.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/subtraction.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/subtraction.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/LongArithmetic/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/LongArithmetic/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/LongArithmetic.dir/src/fibonacci.cpp.o -c /Users/vladik/Desktop/lab5/LongArithmetic/src/fibonacci.cpp",
+  "file": "/Users/vladik/Desktop/lab5/LongArithmetic/src/fibonacci.cpp",
+  "output": "CMakeFiles/LongArithmetic.dir/src/fibonacci.cpp.o"
+}
+]

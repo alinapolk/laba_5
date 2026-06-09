@@ -1,0 +1,3 @@
+/Users/vladik/Desktop/lab5/LongArithmetic/build/CMakeFiles/LongArithmetic.dir
+/Users/vladik/Desktop/lab5/LongArithmetic/build/CMakeFiles/edit_cache.dir
+/Users/vladik/Desktop/lab5/LongArithmetic/build/CMakeFiles/rebuild_cache.dir

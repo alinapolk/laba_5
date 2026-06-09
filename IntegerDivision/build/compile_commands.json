@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/vladik/Desktop/lab5/IntegerDivision/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/IntegerDivision/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/IntegerDivision.dir/src/division.cpp.o -c /Users/vladik/Desktop/lab5/IntegerDivision/src/division.cpp",
+  "file": "/Users/vladik/Desktop/lab5/IntegerDivision/src/division.cpp",
+  "output": "CMakeFiles/IntegerDivision.dir/src/division.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Desktop/lab5/IntegerDivision/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Desktop/lab5/IntegerDivision/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/IntegerDivision.dir/main.cpp.o -c /Users/vladik/Desktop/lab5/IntegerDivision/main.cpp",
+  "file": "/Users/vladik/Desktop/lab5/IntegerDivision/main.cpp",
+  "output": "CMakeFiles/IntegerDivision.dir/main.cpp.o"
+}
+]
